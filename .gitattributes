@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.ftl -linguist-detectable
+cargo/remote/* linguist-vendored
+
+# Windows installer template: keep original line endings
+qt/installer/windows-template/** -text
